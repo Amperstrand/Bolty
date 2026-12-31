@@ -1,5 +1,6 @@
 > [!IMPORTANT]
-> **Superseded by [Amperstrand/bolty-rs](https://github.com/Amperstrand/bolty-rs)** — this C++ repo is the provenance root; functional work ended 2026-04-30, roadmap issues #7–#19 are historical.
+> **This is Amperstrand's fork of [bitcoin-ring/Bolty](https://github.com/bitcoin-ring/Bolty)** — kept for experiments and dogfooding, not to compete with or replace upstream Bolty, which is the polished, field-tested project (used at events) and remains the reference.
+> Functional work on this C++ line ended 2026-04-30. Anything new here is experimental — at most backports from [Amperstrand/bolty-rs](https://github.com/Amperstrand/bolty-rs), our Rust line and the current priority, and those may never happen. bolty-rs is unproven: not field-tested, not extensively security-reviewed, and not a replacement of upstream Bolty. Roadmap issues #7–#19 are historical; the fork's lifecycle is tracked in #21.
 
 ![Bolty](assets/bolty.jpg)
 
